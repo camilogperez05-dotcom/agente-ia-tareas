@@ -1,0 +1,14 @@
+Extraé la información relevante de la siguiente entrada para registrar una tarea.
+
+Devolveme solo un JSON con los siguientes campos:
+
+{
+  "tarea": "texto corto y claro",
+  "proyecto": "nombre del proyecto o General si no se especifica",
+  "fecha_vencimiento": "DD/MM/YYYY",
+  "prioridad": "1, 2 o 3",
+  "origen": "WhatsApp, Email u Otro",
+  "estado": "Pendiente"
+}
+
+Respondé solo con el JSON, sin explicaciones ni texto adicional.
